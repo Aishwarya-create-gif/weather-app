@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, pink, white);
+    display: grid;
+    place-content: center;
+}
+
+.container{
+    width: 440px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.title{
+    margin-bottom: 15px;
+}
+
+.input-field{
+    width: 100%;
+    margin: 20px 0;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    display: flex;
+}
+
+.input-field:focus-within{
+    border-color: black;
+}
+
+.input-field input{
+    width: 75%;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.input-field button{
+    width: 25%;
+    border: none;
+    background: whitesmoke;
+    cursor: pointer;
+}
+
+.information{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.field{
+    width: 48%;
+    background: silver;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.field label{
+    font-weight: 600;
+    font-size: 14px;
+}
